@@ -1,0 +1,84 @@
+# Opción B de panel: Pages CMS (app.pagescms.org). No necesita servidor propio.
+media:
+  input: img/uploads
+  output: img/uploads
+content:
+  - name: posts
+    label: Carrusel y lo más reciente
+    type: file
+    path: content/posts.json
+    format: json
+    fields:
+      - name: items
+        label: Entradas
+        type: object
+        list: true
+        fields:
+          - { name: id, label: Pestaña a la que lleva, type: string }
+          - { name: fecha, label: Fecha, type: date, options: { format: "yyyy-MM-dd" } }
+          - { name: tipo, label: Tipo, type: select, options: { values: [guia, evento, noticia, articulo, dato] } }
+          - { name: cat, label: Etiqueta, type: string }
+          - { name: titulo, label: Título, type: string }
+          - { name: resumen, label: Resumen, type: text }
+          - { name: color, label: Color de la ilustración, type: string }
+  - name: noticias
+    label: Noticias
+    type: file
+    path: content/noticias.json
+    format: json
+    fields:
+      - name: items
+        label: Noticias
+        type: object
+        list: true
+        fields:
+          - { name: fecha, label: Fecha, type: date, options: { format: "yyyy-MM-dd" } }
+          - { name: k, label: Categoría, type: string }
+          - { name: titulo, label: Título, type: string }
+          - { name: texto, label: Texto, type: text }
+          - { name: fuente, label: Fuente, type: string }
+          - { name: url, label: Link de la fuente, type: string }
+  - name: datos
+    label: Datos curiosos
+    type: file
+    path: content/datos.json
+    format: json
+    fields:
+      - name: items
+        label: Datos
+        type: object
+        list: true
+        fields:
+          - { name: n, label: Número grande, type: string }
+          - { name: titulo, label: Título, type: string }
+          - { name: texto, label: Texto, type: text }
+          - { name: f, label: Fuente, type: string }
+  - name: medios
+    label: GIFs y animaciones
+    type: file
+    path: content/medios.json
+    format: json
+    fields:
+      - name: items
+        label: Espacios
+        type: object
+        list: true
+        fields:
+          - { name: id, label: Espacio (no lo cambies), type: string }
+          - { name: descripcion, label: Qué debe mostrar, type: text }
+          - { name: archivo, label: GIF o imagen, type: image }
+          - { name: texto_alt, label: Descripción de la imagen, type: string }
+  - name: sitio
+    label: Datos del sitio y evento activo
+    type: file
+    path: content/sitio.json
+    format: json
+    fields:
+      - { name: nombre, label: Nombre, type: string }
+      - { name: descripcion, label: Descripción, type: text }
+      - { name: youtube, label: Link de YouTube, type: string }
+      - { name: twitch, label: Link de Twitch, type: string }
+      - { name: evento_titulo, label: Título del evento activo, type: string }
+      - { name: evento_texto, label: Texto del evento activo, type: text }
+      - { name: evento_link, label: Pestaña de su guía, type: string }
+      - { name: evento_fin_utc, label: Fin del evento en UTC, type: string }

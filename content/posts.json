@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "id": "guia-invierno",
+      "fecha": "2026-12-27",
+      "tipo": "evento",
+      "cat": "Guía de evento",
+      "titulo": "Campaña de invierno: qué jugar antes del 5 de enero",
+      "resumen": "Furious Charge da 30 Dragon Stones y Burst Mode regala el título de Goku si pasas de 8000 puntos.",
+      "color": "#e8401c"
+    },
+    {
+      "id": "art-beerus",
+      "fecha": "2026-12-27",
+      "tipo": "noticia",
+      "cat": "Anime",
+      "titulo": "Hoy sale el episodio 12 de Dragon Ball Super: Beerus",
+      "resumen": "Goku y Vegeta vuelven a entrenar y Champa llega con la idea de un torneo entre universos.",
+      "color": "#2f6fd1"
+    },
+    {
+      "id": "guia-equipo",
+      "fecha": "2026-12-27",
+      "tipo": "guia",
+      "cat": "Guía Dokkan",
+      "titulo": "Tu primer equipo: líder, categorías y links",
+      "resumen": "Seis pasos para armar un equipo que sí aguante, y cómo no tirar piedras.",
+      "color": "#ff7a1a"
+    },
+    {
+      "id": "guia-tipos",
+      "fecha": "2026-12-27",
+      "tipo": "guia",
+      "cat": "Guía Dokkan",
+      "titulo": "Dokkan desde cero: tipos, ki y súper ataques",
+      "resumen": "El ciclo de tipos, cuánto ki necesitas y por qué el color de las esferas importa.",
+      "color": "#c8261c"
+    },
+    {
+      "id": "guia-eventos",
+      "fecha": "2026-12-27",
+      "tipo": "guia",
+      "cat": "Guía Dokkan",
+      "titulo": "Los tipos de eventos y para qué sirve cada uno",
+      "resumen": "Historia, crecimiento, desafío y Z-Battles, explicados en un minuto.",
+      "color": "#3f8f86"
+    },
+    {
+      "id": "art-daima",
+      "fecha": "2026-12-26",
+      "tipo": "articulo",
+      "cat": "Artículo",
+      "titulo": "Dragon Ball Daima: la última historia de Toriyama",
+      "resumen": "20 episodios, un Goku niño y el Super Saiyajin 4 dentro de la historia.",
+      "color": "#c8261c"
+    },
+    {
+      "id": "art-origen",
+      "fecha": "2026-12-26",
+      "tipo": "articulo",
+      "cat": "Artículo",
+      "titulo": "De dónde salió Goku: Dragon Ball y Viaje al Oeste",
+      "resumen": "La novela china que inspiró a Toriyama y por qué son siete esferas.",
+      "color": "#2f6fd1"
+    }
+  ]
+}

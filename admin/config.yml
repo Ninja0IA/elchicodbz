@@ -1,0 +1,88 @@
+# Configuración del panel /admin (Sveltia CMS)
+# 1) Cambia TU_USUARIO/TU_REPOSITORIO por los tuyos.
+# 2) Para entrar con el botón "Iniciar sesión con GitHub" necesitas el pequeño servicio de inicio de sesión
+#    (sveltia-cms-auth en Cloudflare Workers) y poner su dirección en base_url. Lee el README.
+#    Mientras tanto puedes entrar con un token personal de GitHub desde la pantalla de inicio del panel.
+backend:
+  name: github
+  repo: Ninja0IA/elchicodbz
+  branch: main
+  # base_url: https://TU-WORKER.workers.dev
+
+media_folder: img/uploads
+public_folder: img/uploads
+
+collections:
+  - name: contenido
+    label: Contenido del blog
+    files:
+      - name: posts
+        label: Carrusel y lo más reciente
+        file: content/posts.json
+        format: json
+        fields:
+          - name: items
+            label: Entradas
+            widget: list
+            fields:
+              - {name: id, label: "Pestaña a la que lleva (ej. guia-tipos)", widget: string}
+              - {name: fecha, label: Fecha, widget: datetime, format: "YYYY-MM-DD", time_format: false}
+              - {name: tipo, label: Tipo, widget: select, options: [guia, evento, noticia, articulo, dato]}
+              - {name: cat, label: Etiqueta, widget: string}
+              - {name: titulo, label: Título, widget: string}
+              - {name: resumen, label: Resumen, widget: text}
+              - {name: color, label: "Color de la ilustración (ej. #ff7a1a)", widget: string}
+      - name: noticias
+        label: Noticias
+        file: content/noticias.json
+        format: json
+        fields:
+          - name: items
+            label: Noticias
+            widget: list
+            fields:
+              - {name: fecha, label: Fecha, widget: datetime, format: "YYYY-MM-DD", time_format: false}
+              - {name: k, label: Categoría, widget: string}
+              - {name: titulo, label: Título, widget: string}
+              - {name: texto, label: Texto, widget: text}
+              - {name: fuente, label: Fuente, widget: string}
+              - {name: url, label: "Link de la fuente (https://...)", widget: string}
+      - name: datos
+        label: Datos curiosos
+        file: content/datos.json
+        format: json
+        fields:
+          - name: items
+            label: Datos
+            widget: list
+            fields:
+              - {name: n, label: "Número grande", widget: string}
+              - {name: titulo, label: Título, widget: string}
+              - {name: texto, label: Texto, widget: text}
+              - {name: f, label: Fuente, widget: string}
+      - name: medios
+        label: GIFs y animaciones de las guías
+        file: content/medios.json
+        format: json
+        fields:
+          - name: items
+            label: Espacios
+            widget: list
+            fields:
+              - {name: id, label: "Espacio (no lo cambies)", widget: string}
+              - {name: descripcion, label: Qué debe mostrar, widget: text}
+              - {name: archivo, label: GIF o imagen, widget: image, required: false}
+              - {name: texto_alt, label: "Descripción para quien no ve la imagen", widget: string, required: false}
+      - name: sitio
+        label: Datos del sitio y evento activo
+        file: content/sitio.json
+        format: json
+        fields:
+          - {name: nombre, label: Nombre, widget: string}
+          - {name: descripcion, label: Descripción, widget: text}
+          - {name: youtube, label: "Link de YouTube", widget: string}
+          - {name: twitch, label: "Link de Twitch", widget: string, required: false}
+          - {name: evento_titulo, label: Título del evento activo, widget: string}
+          - {name: evento_texto, label: Texto del evento activo, widget: text}
+          - {name: evento_link, label: "Pestaña de su guía (ej. #guia-invierno)", widget: string}
+          - {name: evento_fin_utc, label: "Fin del evento en UTC (ej. 2027-01-05T07:59:00Z)", widget: string}

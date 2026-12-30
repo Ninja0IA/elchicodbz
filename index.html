@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Guías de Dokkan Battle, noticias y datos curiosos de Dragon Ball en español.">
+<link rel="icon" href="img/logo.jpg">
+
+<title>El Chico DBZ blog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kalam:wght@400;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#inicio" aria-label="El Chico DBZ, inicio">
+   <img src="img/logo.jpg" alt="" width="46" height="46">
+   <b>El Chico DBZ</b>
+  </a>
+  <nav id="nav" aria-label="Secciones">
+   <a href="#inicio">Inicio</a>
+   <a href="#guias">Guías Dokkan</a>
+   <a href="#noticias">Noticias</a>
+   <a href="#articulos">Artículos</a>
+   <a href="#curiosidades">Datos curiosos</a>
+   <a href="#acerca">Acerca</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<!-- ========== INICIO ========== -->
+<section data-view="inicio">
+ <div class="hero">
+  <div class="wrap">
+   <div class="track" id="track" aria-roledescription="carrusel" aria-label="Lo más reciente" tabindex="0"></div>
+   <div class="ctl">
+    <button id="prev" aria-label="Anterior">‹</button>
+    <div class="dots" id="dots"></div>
+    <button id="next" aria-label="Siguiente">›</button>
+   </div>
+  </div>
+ </div>
+
+ <div class="band">
+  <div class="wrap">
+   <div class="live paper tilt-c">
+    <div>
+     <span class="meta">Evento activo en Dokkan Battle</span>
+     <h2 id="evTitulo">Campaña de invierno: Furious Charge y Burst Mode</h2>
+     <p id="evTexto">Hasta 30 Dragon Stones en misiones. Termina el martes 5 de enero a la 1:59 de la mañana, hora del centro de México.</p>
+     <a class="more" id="evLink" href="#guia-invierno" style="color:var(--pi)">Leer la guía del evento ›</a>
+    </div>
+    <div class="clock" id="clock" aria-live="off">
+     <div><b id="cd">-</b><span>días</span></div>
+     <div><b id="ch">-</b><span>horas</span></div>
+     <div><b id="cm">-</b><span>minutos</span></div>
+    </div>
+   </div>
+   <div class="chips">
+    <a href="#guia-tipos">Tipos y ki</a>
+    <a href="#guia-equipo">Primer equipo</a>
+    <a href="#guia-invierno">Evento de invierno</a>
+    <a href="#guia-eventos">Tipos de eventos</a>
+    <a href="#art-beerus">Super: Beerus</a>
+    <a href="#art-daima">Daima</a>
+   </div>
+  </div>
+ </div>
+
+ <div class="band">
+  <div class="wrap">
+   <div class="head"><h2><span class="scrib">Lo más reciente</span></h2><a class="more" href="#guias">Todas las guías ›</a></div>
+   <div class="grid" id="latest"></div>
+  </div>
+ </div>
+
+ <div class="band">
+  <div class="wrap">
+   <div class="head"><h2>Noticias de la semana</h2><a class="more" href="#noticias">Ver todas ›</a></div>
+   <ul class="news" id="newsHome"></ul>
+  </div>
+ </div>
+
+ <div class="band">
+  <div class="wrap">
+   <div class="head"><h2>¿Sabías que…?</h2><a class="more" href="#curiosidades">Más datos ›</a></div>
+   <div class="grid" id="factHome"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ========== GUÍAS ========== -->
+<section data-view="guias">
+ <div class="band"><div class="wrap">
+  <h1>Guías de Dokkan Battle</h1>
+  <p>Explicadas en español, sin relleno, con fuentes y fecha de revisión en cada una.</p>
+  <div class="grid" id="guideList"></div>
+ </div></div>
+</section>
+
+<!-- GUÍA: tipos y ki -->
+<section data-view="guia-tipos">
+ <div class="band"><div class="wrap guide">
+  <a class="back" href="#guias">‹ Todas las guías</a>
+  <h1>Dokkan desde cero: tipos, ki y súper ataques</h1>
+  <div class="byline"><span>Por El Chico DBZ</span><span>Revisada el 27 de diciembre de 2026</span><span>Lectura de 4 minutos</span></div>
+  <div class="key paper tilt-a"><p>Lo esencial: junta esferas del mismo color que tu personaje, porque cada una vale doble, y ataca a los tipos a los que les ganas. Con 12 de ki sale el súper ataque.</p></div>
+  <h2>El ciclo de tipos</h2>
+  <p>Hay cinco tipos y cada uno le gana a uno y pierde contra otro. Si atacas a un tipo al que le ganas, pegas más fuerte; si te ataca el tipo que te gana, recibes más daño.</p>
+  <div class="cycle" aria-label="AGL le gana a STR, STR a PHY, PHY a INT, INT a TEQ y TEQ a AGL">
+   <span class="t" style="background:#1f6fd6">AGL</span><span class="arr">le gana a</span>
+   <span class="t" style="background:#d62f2f">STR</span><span class="arr">le gana a</span>
+   <span class="t" style="background:#c99a00">PHY</span><span class="arr">le gana a</span>
+   <span class="t" style="background:#8a3fd1">INT</span><span class="arr">le gana a</span>
+   <span class="t" style="background:#1d9a4a">TEQ</span><span class="arr">le gana a</span>
+   <span class="t" style="background:#1f6fd6">AGL</span>
+  </div>
+  <p class="note">El ciclo da la vuelta completa: TEQ cierra el círculo ganándole a AGL.</p>
+  <h3>Super y Extreme</h3>
+  <p>Los personajes que suben con el despertar Z llevan encima de su tipo la marca Super (casi siempre héroes) o Extreme (casi siempre villanos). Cuando tienen la ventaja, pegan todavía más y reciben todavía menos daño.</p>
+  <h2>El ki y los súper ataques</h2>
+  <p>En combate juntas esferas de colores. Cada esfera da 1 de ki, y las del mismo tipo que tu personaje dan 2. El ki acumulado decide qué ataque sale:</p>
+  <div class="ki">
+   <div><b>Ataque normal</b><span style="width:30%">menos de 12</span></div>
+   <div><b>Súper ataque</b><span style="width:50%">12 de ki</span></div>
+   <div><b>Ultra súper (solo LR)</b><span style="width:75%">18 de ki</span></div>
+   <div><b>Tope</b><span style="width:100%">24 de ki</span></div>
+  </div>
+  <div class="media">
+   <div class="lbl">Animación hecha para el blog</div>
+   <div class="demo" aria-label="Animación: se juntan esferas de ki y la barra llega a 12">
+    <div class="orbs">
+     <span class="orb" style="background:#1f6fd6;animation-delay:0s"></span>
+     <span class="orb" style="background:#1f6fd6;animation-delay:.6s"></span>
+     <span class="orb" style="background:#d62f2f;animation-delay:1.2s"></span>
+     <span class="orb" style="background:#1f6fd6;animation-delay:1.8s"></span>
+     <span class="orb" style="background:#1f6fd6;animation-delay:2.4s"></span>
+     <span class="orb" style="background:#1f6fd6;animation-delay:3s"></span>
+     <span class="orb" style="background:#1f6fd6;animation-delay:3.6s"></span>
+    </div>
+    <div class="kibar"><i></i></div>
+    <div class="kitxt">Personaje AGL: 6 esferas azules (12) + 1 roja (1) = 13 de ki, sale su súper ataque</div>
+   </div>
+  </div>
+  <p>Por eso conviene trazar el camino de esferas que pase por las de tu color, aunque sea más corto. Dos esferas de tu tipo valen lo mismo que cuatro de otro.</p>
+  <h3>Modo Dokkan</h3>
+  <p>Después de suficientes combinaciones se activa el modo Dokkan: trazas una Z sobre siete objetivos mientras pasa una esfera de ki, y sale un ataque más fuerte.</p>
+  <div class="media" data-media="gif-1"><div class="lbl">Espacio para tu GIF</div><div class="box">Aquí va un GIF grabado por ti: cómo trazar la Z sobre los siete objetivos en el modo Dokkan.</div></div>
+  <div class="warn paper tilt-b"><h3>Lo que no pude confirmar</h3><p>Cuánto daño extra da exactamente la ventaja de tipo y cómo se enfrentan un Super contra un Extreme. Las fuentes actuales que revisé no lo dicen, así que no pongo números inventados.</p></div>
+  <p class="src">Fuentes: <a href="https://en.wikipedia.org/wiki/Dragon_Ball_Z:_Dokkan_Battle">Wikipedia, Dragon Ball Z: Dokkan Battle</a> · <a href="https://www.touchtapplay.com/dragon-ball-z-dokkan-battle-type-chart/">TouchTapPlay, tabla de tipos</a></p>
+ </div></div>
+</section>
+
+<!-- GUÍA: primer equipo -->
+<section data-view="guia-equipo">
+ <div class="band"><div class="wrap guide">
+  <a class="back" href="#guias">‹ Todas las guías</a>
+  <h1>Tu primer equipo: líder, categorías y links</h1>
+  <div class="byline"><span>Por El Chico DBZ</span><span>Revisada el 27 de diciembre de 2026</span><span>Lectura de 5 minutos</span></div>
+  <div class="key paper tilt-a"><p>Lo esencial: un buen equipo se arma alrededor del líder. Escoge un líder de categoría, llena el equipo con personajes de esa categoría y acomoda juntos a los que comparten links.</p></div>
+  <h2>Seis pasos para armarlo</h2>
+  <ol class="steps">
+   <li><b>Escoge al líder.</b> Su habilidad de líder sube ki y estadísticas a una categoría, por ejemplo una saga o un grupo de personajes. Todo el equipo gira alrededor de eso.</li>
+   <li><b>Llena con esa categoría.</b> Los personajes que no entran en la categoría del líder no reciben su bono, así que se notan más débiles.</li>
+   <li><b>Acomoda los links.</b> Cuando dos personajes que están lado a lado comparten link skills, los dos ganan bonos extra. Ponlos juntos en la rotación.</li>
+   <li><b>Equilibra los papeles.</b> Lleva al menos a uno que aguante golpes, un par que peguen fuerte y alguno de apoyo, y trata de cubrir varios tipos.</li>
+   <li><b>Aprovecha al invitado.</b> Antes de cada misión eliges una carta invitada que trae su propia habilidad de líder, así que juegas con dos. Si tu equipo pega mucho pero aguanta poco, un invitado que suba ataque ayuda a terminar rápido.</li>
+   <li><b>Refuérzalo con potencial oculto.</b> Los eventos semanales dan materiales para desbloquear el potencial oculto de tus personajes. Ve por las estrellas del tablero, que dan los bonos más grandes.</li>
+  </ol>
+  <div class="media" data-media="gif-2"><div class="lbl">Espacio para tu GIF</div><div class="box">Aquí va un GIF grabado por ti: cómo mover a dos personajes con los mismos links para que queden lado a lado.</div></div>
+  <h2>Para no desperdiciar piedras</h2>
+  <p>Termina el modo historia completo, que es la fuente más grande de piedras al empezar. Antes de invocar en un banner, investiga a los personajes que trae, porque gastar en uno débil te atrasa mucho. Si apenas empiezas, puedes reinstalar para repetir las primeras invocaciones gratis hasta sacar uno fuerte.</p>
+  <div class="warn paper tilt-b"><h3>Lo que no pude confirmar</h3><p>Si este año habrá campaña de Año Nuevo en la versión Global y qué traerá. El año pasado (enero de 2026) hubo 26 piedras de regalo y dos invocaciones escalonadas de Año Nuevo, pero la lista de banners que revisé hoy todavía no muestra la de 2027. Conviene esperar el anuncio antes de gastar.</p></div>
+  <p class="src">Fuentes: <a href="https://gamerant.com/dragon-ball-z-dokkan-battle-beginner-tips/">Game Rant, consejos para principiantes</a> · <a href="https://en.wikipedia.org/wiki/Dragon_Ball_Z:_Dokkan_Battle">Wikipedia, Dokkan Battle</a> · <a href="https://dokkaninfo.com/news/106703">Dokkan Info, Año Nuevo 2026</a> · <a href="https://glben.dokkaninfo.com/banners">Dokkan Info, banners</a></p>
+ </div></div>
+</section>
+
+<!-- GUÍA: evento de invierno -->
+<section data-view="guia-invierno">
+ <div class="band"><div class="wrap guide">
+  <a class="back" href="#guias">‹ Todas las guías</a>
+  <h1>Campaña de invierno 2026: qué jugar antes del 5 de enero</h1>
+  <div class="byline"><span>Por El Chico DBZ</span><span>Revisada el 27 de diciembre de 2026</span><span>Versión Global</span><span>Lectura de 4 minutos</span></div>
+  <div class="key paper tilt-a"><p>Lo esencial: juega primero Furious Charge en Z-HARD para abrir SUPER 3, porque sus misiones dan 30 Dragon Stones. Luego intenta pasar de 8000 puntos en Burst Mode para ganar el título de Goku.</p></div>
+
+  <h2>Fechas en hora del centro de México</h2>
+  <div class="when">
+   <div><b>Empezó</b><span>Lunes 21 de diciembre, 11:00 de la noche</span></div>
+   <div><b>Termina</b><span>Martes 5 de enero, 1:59 de la mañana</span></div>
+   <div><b>Premios de Burst Mode</b><span>Del 5 de enero hasta el martes 12 de enero, 8:59 de la mañana</span></div>
+  </div>
+
+  <h2>Furious Charge! Breaking the Siege!</h2>
+  <p>Te toca derrotar a una oleada de soldados de Freezer que cargan contra ti. Cada fase que avanzas, los enemigos tienen más vida.</p>
+  <ol class="steps">
+   <li><b>Arma tu equipo con la categoría Storied Figures.</b> Los personajes de esa categoría hacen mucho más daño en este evento.</li>
+   <li><b>Pasa Z-HARD primero.</b> Es requisito para que se abra la dificultad SUPER 3.</li>
+   <li><b>Termina antes de la tercera carga.</b> Si los enemigos cargan 3 veces sin que los derrotes a todos, pierdes. Ojo: las cargas durante la forma gigante, el mono gigante y la furia también cuentan.</li>
+   <li><b>Cobra las misiones.</b> Entre todas dan 30 Dragon Stones y otros objetos.</li>
+  </ol>
+  <div class="media" data-media="gif-3"><div class="lbl">Espacio para tu GIF</div><div class="box">Aquí va un GIF grabado por ti: el contador de cargas de los soldados y en qué momento conviene usar el súper ataque.</div></div>
+
+  <h2>Burst Mode renovado</h2>
+  <p>Es un modo para romper tu récord de puntos. Tú eliges las condiciones: unas hacen más fuertes a los enemigos y otras limitan a tu equipo. Si no eliges ninguna, juegas en modo normal.</p>
+  <ul>
+   <li>En esta renovación cambiaron todas las condiciones y misiones.</li>
+   <li>Si terminas con 8000 puntos o más, ganas el título único «Fighting Legend: Goku».</li>
+   <li>Al cerrar el evento recibes Burst Coins según tu mejor puntuación, y las cambias por canciones en la Colección de música para tu perfil y tus equipos.</li>
+   <li>Los premios no llegan a la caja de regalos: se entregan solos cuando inicias sesión entre el 5 y el 12 de enero.</li>
+  </ul>
+  <div class="warn paper tilt-b"><h3>Lo que no pude confirmar</h3><p>Cuántas Burst Coins da cada puntuación y si la campaña trae piedras por iniciar sesión. Los anuncios que revisé no lo dicen.</p></div>
+  <div class="yours paper tilt-a">Espacio para tu opinión: qué equipo usaste tú y cuántos puntos sacaste en Burst Mode.</div>
+  <p class="src">Fuentes: <a href="https://dokkan.fyi/news/107566">Dokkan.fyi, campaña de invierno</a> · <a href="https://dokkan.fyi/news/107567">Dokkan.fyi, Furious Charge</a> · <a href="https://dokkan.fyi/news/107568">Dokkan.fyi, Burst Mode</a></p>
+ </div></div>
+</section>
+
+<!-- GUÍA: tipos de eventos -->
+<section data-view="guia-eventos">
+ <div class="band"><div class="wrap guide">
+  <a class="back" href="#guias">‹ Todas las guías</a>
+  <h1>Los tipos de eventos en Dokkan y para qué sirve cada uno</h1>
+  <div class="byline"><span>Por El Chico DBZ</span><span>Revisada el 27 de diciembre de 2026</span><span>Lectura de 3 minutos</span></div>
+  <div class="key paper tilt-a"><p>Lo esencial: los eventos son de donde sale casi todo lo que necesitas para mejorar a tus personajes, así que revisa la lista de eventos cada semana.</p></div>
+  <ol class="steps">
+   <li><b>Eventos de historia.</b> Cuentan sagas y suelen dar personajes y materiales para invocar.</li>
+   <li><b>Eventos de crecimiento.</b> Dan los materiales para entrenar y despertar a tus personajes.</li>
+   <li><b>Eventos de desafío.</b> Son los más difíciles y ponen a prueba un equipo ya armado.</li>
+   <li><b>Z-Battles.</b> Peleas que repites contra el mismo jefe para despertar a un personaje paso a paso.</li>
+  </ol>
+  <h2>Dos hábitos que ayudan</h2>
+  <p>Juega cada semana los eventos que dan materiales de potencial oculto, porque solo salen de ahí. Y termina el modo historia, que al principio es la fuente más grande de piedras.</p>
+  <div class="yours paper tilt-a">Espacio para tu opinión: qué eventos te parecen más útiles cuando vas empezando.</div>
+  <p class="src">Fuente: <a href="https://gamerant.com/dragon-ball-z-dokkan-battle-beginner-tips/">Game Rant, consejos para principiantes</a></p>
+ </div></div>
+</section>
+
+<!-- ========== NOTICIAS ========== -->
+<section data-view="noticias">
+ <div class="band"><div class="wrap">
+  <h1>Noticias</h1>
+  <p>Lo que se movió en diciembre en anime, juegos y revistas. Cada nota lleva su fuente.</p>
+  <ul class="news" id="newsAll"></ul>
+ </div></div>
+</section>
+
+<!-- ========== ARTÍCULOS ========== -->
+<section data-view="articulos">
+ <div class="band"><div class="wrap">
+  <h1>Artículos</h1>
+  <p>Contexto, historia y análisis para fans.</p>
+  <div class="grid" id="artList"></div>
+ </div></div>
+</section>
+
+<section data-view="art-beerus">
+ <div class="band"><div class="wrap guide">
+  <a class="back" href="#articulos">‹ Todos los artículos</a>
+  <h1>Dragon Ball Super: Beerus, el regreso de Super por los 40 años</h1>
+  <div class="byline"><span>Por El Chico DBZ</span><span>27 de diciembre de 2026</span><span>Lectura de 3 minutos</span></div>
+  <div class="key paper tilt-a"><p>En resumen: es una versión remasterizada de Dragon Ball Super que Toei Animation hizo para el 40 aniversario de la franquicia. Va en el episodio 12 y ya llegó Champa.</p></div>
+  <h2>Qué es</h2>
+  <p>Toei Animation la anunció el 25 de enero de 2026 como parte de los festejos por los 40 años de Dragon Ball. Se estrenó el 11 de octubre de 2026 en Fuji TV, en Japón, los domingos a las 23:15.</p>
+  <p>Empieza igual que la serie original: con el arco de la Batalla de los Dioses. Años después de la pelea contra Majin Buu, Beerus, el dios de la destrucción, despierta y va a la Tierra porque oyó de un saiyajin que derrotó a Freezer.</p>
+  <h2>Dónde va la historia</h2>
+  <p>El episodio 12, que se transmite hoy 27 de diciembre, trae a Goku y Vegeta de vuelta al entrenamiento y la llegada de Champa, el dios de la destrucción del Universo 6, que propone un torneo contra el Universo 7.</p>
+  <h2>Lo que viene</h2>
+  <p>El mismo día del anuncio se dio a conocer Dragon Ball Super: The Galactic Patrol, que adaptará el arco del Prisionero de la Patrulla Galáctica del manga. Todavía no tiene fecha de estreno.</p>
+  <div class="yours paper tilt-a">Espacio para tu opinión: qué te pareció el remaster frente a la serie original.</div>
+  <p class="src">Fuentes: <a href="https://en.wikipedia.org/wiki/Dragon_Ball_Super_(TV_series)">Wikipedia, Dragon Ball Super</a> · <a href="https://www.fujitv.com/animation/dragonball_super/">Fuji TV</a> · <a href="https://www.dbzfigures.com/dragon-ball-news/dragon-ball-news-for-the-week-of-december-21-2026/">DBZ Figures, semana del 21 de diciembre</a></p>
+ </div></div>
+</section>
+
+<section data-view="art-daima">
+ <div class="band"><div class="wrap guide">
+  <a class="back" href="#articulos">‹ Todos los artículos</a>
+  <h1>Dragon Ball Daima: la última historia de Toriyama</h1>
+  <div class="byline"><span>Por El Chico DBZ</span><span>27 de diciembre de 2026</span><span>Lectura de 3 minutos</span></div>
+  <div class="key paper tilt-a"><p>En resumen: 20 episodios, del 11 de octubre de 2024 al 28 de febrero de 2025. Toriyama escribió la historia y diseñó a los personajes, y murió antes del estreno.</p></div>
+  <h2>De qué trata</h2>
+  <p>Un año después de la derrota de Majin Buu, Gomah, el nuevo gobernante del Reino Demoníaco, secuestra a Dende y usa las esferas del dragón para convertir a Goku y a sus amigos en niños. Para deshacer el deseo, el grupo recorre los tres mundos del Reino Demoníaco buscando sus propias esferas.</p>
+  <h2>El trabajo de Toriyama</h2>
+  <p>Akira Toriyama escribió la historia, diseñó a los personajes y también muchos vehículos, monstruos y personajes de fondo; además puso el nombre de la serie. Murió el 1 de marzo de 2024, siete meses antes del estreno, así que Daima quedó como su último gran trabajo en la franquicia.</p>
+  <h2>El momento que más se comentó</h2>
+  <p>En el episodio 18, Neva usa su magia para darle a Goku el poder de llegar al Super Saiyajin 4, una transformación que hasta entonces solo existía fuera de la historia principal.</p>
+  <div class="yours paper tilt-a">Espacio para tu opinión: cuál fue tu episodio favorito y por qué.</div>
+  <p class="src">Fuente: <a href="https://en.wikipedia.org/wiki/Dragon_Ball_Daima">Wikipedia, Dragon Ball Daima</a></p>
+ </div></div>
+</section>
+
+<section data-view="art-origen">
+ <div class="band"><div class="wrap guide">
+  <a class="back" href="#articulos">‹ Todos los artículos</a>
+  <h1>De dónde salió Goku: Dragon Ball y Viaje al Oeste</h1>
+  <div class="byline"><span>Por El Chico DBZ</span><span>27 de diciembre de 2026</span><span>Lectura de 3 minutos</span></div>
+  <div class="key paper tilt-a"><p>En resumen: Toriyama se basó a grandes rasgos en Viaje al Oeste, una novela china del siglo XVI, y la idea de juntar esferas viene de otra novela japonesa.</p></div>
+  <h2>Los personajes y sus parecidos</h2>
+  <div class="when">
+   <div><b>Goku</b><span>Sun Wukong, el Rey Mono</span></div>
+   <div><b>Bulma</b><span>Tang Sanzang, el monje</span></div>
+   <div><b>Oolong</b><span>Zhu Bajie, el cerdo</span></div>
+   <div><b>Yamcha</b><span>Sha Wujing</span></div>
+  </div>
+  <h2>Por qué siete esferas</h2>
+  <p>La idea viene de Nansō Satomi Hakkenden, una novela del periodo Edo en la que los héroes juntan ocho cuentas de oración. Toriyama la adaptó a siete esferas del dragón.</p>
+  <h2>Cuánto duró el manga</h2>
+  <p>Se publicó en la Weekly Shōnen Jump del 3 de diciembre de 1984 al 5 de junio de 1995: 519 capítulos reunidos en 42 tomos.</p>
+  <div class="yours paper tilt-a">Espacio para tu opinión: qué otro personaje crees que tiene un origen escondido.</div>
+  <p class="src">Fuente: <a href="https://en.wikipedia.org/wiki/Dragon_Ball">Wikipedia, Dragon Ball</a></p>
+ </div></div>
+</section>
+
+<!-- ========== CURIOSIDADES ========== -->
+<section data-view="curiosidades">
+ <div class="band"><div class="wrap">
+  <h1>Datos curiosos</h1>
+  <p>Cosas que casi nadie sabe del mundo de Dragon Ball y sus juegos, cada una con su fuente.</p>
+  <div class="grid" id="factList"></div>
+ </div></div>
+</section>
+
+<!-- ========== ACERCA ========== -->
+<section data-view="acerca">
+ <div class="band"><div class="wrap guide">
+  <h1>Acerca del blog</h1>
+  <p>El Chico DBZ es un espacio hecho por un fan mexicano que pasa horas en los juegos de Dragon Ball. Aquí van guías claras de los juegos más complicados, datos que casi no se ven y artículos para la comunidad, todo en español.</p>
+  <p>Cada guía lleva quién la escribió, cuándo se revisó y de dónde salen los datos. Si algo no se pudo confirmar, se dice.</p>
+  <p>También estoy en YouTube: <a data-yt href="https://www.youtube.com/@ElChicoDBZ" rel="noopener">El Chico DBZ</a>.</p>
+ </div></div>
+</section>
+</main>
+
+<footer><div class="wrap cols">
+ <p>El Chico DBZ · Blog de fans, sin relación oficial con Toei, Shueisha ni Bandai Namco.</p>
+ <p class="hand"><a data-yt href="https://www.youtube.com/@ElChicoDBZ" rel="noopener">YouTube</a> · <a data-tw href="#" rel="noopener">Twitch</a></p>
+</div></footer>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
